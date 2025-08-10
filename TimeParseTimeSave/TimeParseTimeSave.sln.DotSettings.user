@@ -1,0 +1,9 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=fd7df22c_002D8b93_002D4b53_002Db0da_002D9ce64e59d566/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="TimeParseCorrect" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;NUnit3x::80208713-3046-4B39-99DC-3C778E4BC109::net8.0::TimeParseTimeSave.Test.Tests.TimeParseCorrect&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::80208713-3046-4B39-99DC-3C778E4BC109::net8.0::TimeParseTimeSave.Test.Tests.TimeParseCorrect(0,0,0,"0:0:0")&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::80208713-3046-4B39-99DC-3C778E4BC109::net8.0::TimeParseTimeSave.Test.Tests.TimeParseCorrect(1,1,1,"1:1:1")&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::80208713-3046-4B39-99DC-3C778E4BC109::net8.0::TimeParseTimeSave.Test.Tests.TimeParseCorrect(2,2,2,"2:2:2")&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>
